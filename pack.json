@@ -1,0 +1,13 @@
+{
+  "name": "rigAssetLib",
+  "url": "https://github.com/rigkid/rigAssetLib.git",
+  "ref": "main",
+  "version": "0.1.0",
+  "author": "Rigkid",
+  "license": "MIT Rigkid Contributors",
+  "description": "Offline asset catalog: stable ids, roots, tags, favorites, rename. No UI.",
+  "dependencies": [],
+  "include_paths": [
+    "src"
+  ]
+}
