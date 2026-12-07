@@ -28,6 +28,10 @@ and the record. New folder creates a directory under a root.
 
 Search matches name, label, tag, and category. Tags stay free.
 
+Model weights: `scanModelLane(cat, AppPaths::getSharedModelsDir("llm"), {".gguf"})` indexes one
+lane of the per-user model store (see the AI lanes contract) and `modelFiles(cat)` lists what is
+on disk. The catalog JSON lives in the lane folder, so tags and favorites are shared by every app.
+
 Chrome lives in **rigAssetUi**.
 
 ## Style

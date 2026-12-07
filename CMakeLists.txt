@@ -8,6 +8,8 @@ add_library(${PACK_NAME} STATIC
 	src/Ulid.h
 	src/Catalog.cpp
 	src/Catalog.h
+	src/ModelCatalog.cpp
+	src/ModelCatalog.h
 	src/AssetRecord.h
 )
 target_link_libraries(${PACK_NAME} PUBLIC rigkit)
