@@ -53,7 +53,8 @@ class Catalog {
 	std::string absolutePath(const AssetRecord& rec) const;
 	bool present(const AssetRecord& rec) const;
 
-	std::vector<std::string> listSubdirs(const std::string& rootId, const std::string& folderRel) const;
+	std::vector<std::string> listSubdirs(const std::string& rootId,
+										 const std::string& folderRel) const;
 	std::vector<const AssetRecord*> listFolder(const std::string& rootId,
 											   const std::string& folderRel) const;
 	std::vector<const AssetRecord*> search(const std::string& query, const std::string& category,

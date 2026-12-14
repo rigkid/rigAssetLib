@@ -1,4 +1,4 @@
-# rigAssetLib
+﻿# rigAssetLib
 
 Offline asset catalog. Files stay on disk. The catalog holds a stable ULID, one
 category, free tags, a label, and a favorite flag. No ImGui and no GPU.
@@ -50,3 +50,5 @@ Hooks only look for `clang-format` on PATH and warn, without formatting, when it
 - **Linux:** `sudo apt install clang-format`
 
 From a RigKit host checkout, `./tools/install-hooks.sh` wires every pack repo. Full policy: [RigKit packs Style](https://github.com/rigkid/RigKit/blob/main/packs/README.md#style).
+
+[API/docs](https://rigkid.github.io/rigAssetLib/)

@@ -892,8 +892,8 @@ bool Catalog::relink(const std::string& id, const std::string& absPath, std::str
 	return false;
 }
 
-bool Catalog::mkdir(const std::string& rootId, const std::string& folderRel, const std::string& name,
-					std::string& err) {
+bool Catalog::mkdir(const std::string& rootId, const std::string& folderRel,
+					const std::string& name, std::string& err) {
 	err.clear();
 	const AssetRoot* root = findRoot(rootId);
 	if (!root || root->virtualRoot || root->directory.empty()) {

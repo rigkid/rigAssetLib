@@ -32,9 +32,9 @@ void encode(const std::uint8_t bytes[16], char out[26]) {
 
 std::string makeUlid() {
 	using clock = std::chrono::system_clock;
-	const auto ms = std::chrono::duration_cast<std::chrono::milliseconds>(
-						clock::now().time_since_epoch())
-						.count();
+	const auto ms =
+		std::chrono::duration_cast<std::chrono::milliseconds>(clock::now().time_since_epoch())
+			.count();
 	const auto t = static_cast<std::uint64_t>(ms);
 	std::uint8_t bytes[16] = {};
 	bytes[0] = static_cast<std::uint8_t>((t >> 40) & 0xff);
@@ -45,7 +45,8 @@ std::string makeUlid() {
 	bytes[5] = static_cast<std::uint8_t>(t & 0xff);
 
 	std::random_device rd;
-	std::mt19937_64 gen((static_cast<std::uint64_t>(rd()) << 32) ^ static_cast<std::uint64_t>(rd()));
+	std::mt19937_64 gen((static_cast<std::uint64_t>(rd()) << 32) ^
+						static_cast<std::uint64_t>(rd()));
 	const std::uint64_t hi = gen();
 	const std::uint64_t lo = gen();
 	bytes[6] = static_cast<std::uint8_t>((hi >> 24) & 0xff);
