@@ -10,7 +10,7 @@ namespace asset {
 
 /**
  * @brief Index one lane folder of the shared model store with a Catalog.
- * @details Usage: `scanModelLane(cat, AppPaths::getSharedModelsDir("llm"), {".gguf"})`, then read
+ * @details Usage: `scanModelLane(cat, appPaths::getSharedModelsDir("llm"), {".gguf"})`, then read
  * `modelFiles(cat)`. The catalog JSON sits in the lane folder (`.rigkit-catalog.json`), so ids,
  * tags, and favorites are shared by every RigKit app that uses the folder. Walks the disk once
  * per call - run it from a Refresh button or setup, never per frame. Does not create the lane
